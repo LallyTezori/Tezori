@@ -1,4 +1,4 @@
-# Tezori
+Tezori
 
 
 - Nome: Alessandra Tezori
